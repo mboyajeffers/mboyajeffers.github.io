@@ -1,72 +1,72 @@
 {
-  "generated_at_utc": "2026-12-12T06:22:44+00:00",
+  "generated_at_utc": "2026-12-15T10:35:32+00:00",
   "finance": {
     "spy": {
-      "latest": 705.29,
-      "five_day_return_pct": -3.13
+      "latest": 697.43,
+      "five_day_return_pct": -3.29
     },
     "vix": {
-      "latest": 23.25
+      "latest": 24.03
     }
   },
   "crypto": {
     "top_crypto": [
       {
         "symbol": "BTC",
-        "price_usd": 47551,
-        "change_24h_pct": 2.23
-      },
-      {
-        "symbol": "ETH",
-        "price_usd": 1459.97,
-        "change_24h_pct": 1.44
+        "price_usd": 45251,
+        "change_24h_pct": -3.25
       },
       {
         "symbol": "USDT",
-        "price_usd": 0.999619,
-        "change_24h_pct": 0.03
+        "price_usd": 0.999315,
+        "change_24h_pct": -0.03
+      },
+      {
+        "symbol": "ETH",
+        "price_usd": 1385.3,
+        "change_24h_pct": -4.8
       },
       {
         "symbol": "USDC",
-        "price_usd": 0.99986,
-        "change_24h_pct": 0.02
+        "price_usd": 0.999699,
+        "change_24h_pct": -0.01
       },
       {
         "symbol": "BNB",
-        "price_usd": 448.44,
-        "change_24h_pct": 2.36
+        "price_usd": 427.75,
+        "change_24h_pct": -3.77
       }
     ],
     "top_defi_tvl": [
       {
         "name": "Lido Liquid Staking",
         "category": "Liquid Staking",
-        "tvl_usd": 14087123563,
-        "change_7d_pct": 4.45
+        "tvl_usd": 13240715346,
+        "change_7d_pct": -4.73
       },
       {
         "name": "Aave V3",
         "category": "Lending",
-        "tvl_usd": 12469996636,
-        "change_7d_pct": -0.65
+        "tvl_usd": 11928701259,
+        "change_7d_pct": -5.41
       },
       {
         "name": "Morpho Blue",
         "category": "Lending",
-        "tvl_usd": 8413284626,
-        "change_7d_pct": 6.78
+        "tvl_usd": 8136899618,
+        "change_7d_pct": 0.17
       },
       {
         "name": "SSV Network",
         "category": "Staking Pool",
-        "tvl_usd": 7373739896,
-        "change_7d_pct": -5.24
+        "tvl_usd": 7033178117,
+        "change_7d_pct": -5.32
       },
       {
         "name": "LayerZero V2",
         "category": "Bridge",
-        "tvl_usd": 6955518336,
-        "change_7d_pct": 2.43
+        "tvl_usd": 6942983573,
+        "change_7d_pct": 3.6
       }
     ]
   },
@@ -75,38 +75,38 @@
       {
         "symbol": "AMZN",
         "name": "Amazon",
-        "latest": 252.39,
-        "five_day_return_pct": -0.84
+        "latest": 253.28,
+        "five_day_return_pct": -0.78
       },
       {
         "symbol": "SHOP",
         "name": "Shopify",
-        "latest": 161.28,
-        "five_day_return_pct": 13.84
+        "latest": 164.23,
+        "five_day_return_pct": 11.71
       },
       {
         "symbol": "EBAY",
         "name": "eBay",
-        "latest": 105.62,
-        "five_day_return_pct": -2.21
+        "latest": 103.54,
+        "five_day_return_pct": -5.46
       },
       {
         "symbol": "ETSY",
         "name": "Etsy",
-        "latest": 76.02,
-        "five_day_return_pct": -5.89
+        "latest": 74.61,
+        "five_day_return_pct": -9.51
       },
       {
         "symbol": "W",
         "name": "Wayfair",
-        "latest": 91.71,
-        "five_day_return_pct": -6.8
+        "latest": 90.35,
+        "five_day_return_pct": -8.38
       },
       {
         "symbol": "CHWY",
         "name": "Chewy",
-        "latest": 26.72,
-        "five_day_return_pct": 32.21
+        "latest": 27.56,
+        "five_day_return_pct": 35.1
       }
     ],
     "consumer_sentiment": {
@@ -119,46 +119,46 @@
       {
         "symbol": "FSLR",
         "name": "First Solar",
-        "latest": 144.56,
-        "five_day_return_pct": -3.41
+        "latest": 143.36,
+        "five_day_return_pct": -2.57
       },
       {
         "symbol": "ENPH",
         "name": "Enphase Energy",
-        "latest": 20.28,
-        "five_day_return_pct": -7.31
+        "latest": 19.99,
+        "five_day_return_pct": -5.4
       },
       {
         "symbol": "SEDG",
         "name": "SolarEdge",
-        "latest": 19.07,
-        "five_day_return_pct": -9.88
+        "latest": 18.6,
+        "five_day_return_pct": -13.0
       },
       {
         "symbol": "RUN",
         "name": "Sunrun",
-        "latest": 7.07,
-        "five_day_return_pct": -0.35
+        "latest": 7.09,
+        "five_day_return_pct": 0.28
       },
       {
         "symbol": "ARRY",
         "name": "Array Technologies",
-        "latest": 3.91,
-        "five_day_return_pct": -5.78
+        "latest": 3.83,
+        "five_day_return_pct": -10.51
       }
     ],
     "irradiance": {
       "location": "Phoenix, AZ",
       "unit": "MJ/m2",
       "dates": [
-        "2026-12-11",
-        "2026-12-12",
-        "2026-12-13"
+        "2026-12-15",
+        "2026-12-16",
+        "2026-12-17"
       ],
       "shortwave_radiation_sum": [
-        12.94,
-        12.29,
-        13.46
+        12.99,
+        13.12,
+        12.88
       ]
     }
   }
